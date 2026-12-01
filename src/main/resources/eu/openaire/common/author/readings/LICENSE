@@ -1,0 +1,26 @@
+The dictionaries in this directory are made from the sources below by tools/name-readings in this repository, which
+selects and reformats their entries and adds spellings written by hand. They are distributed under the licences of
+their sources, which differ from the licence of the code of this repository.
+
+ja-surnames.tsv.gz, ja-given.tsv.gz
+  Adapted from JMnedict, the Japanese proper names dictionary of the Electronic Dictionary Research and Development
+  Group (https://www.edrdg.org/enamdict/enamdict_doc.html), the property of the Group, used in conformity with its
+  licence (https://www.edrdg.org/edrdg/licence.html). Licensed under the Creative Commons Attribution-ShareAlike 4.0
+  International licence (https://creativecommons.org/licenses/by-sa/4.0/). Changes: the readings of the entries
+  tagged as surnames and given names, by name, romanized in Hepburn with and without long vowels.
+
+zh-surnames.tsv.gz
+  Adapted from CC-CEDICT (https://www.mdbg.net/chinese/dictionary?page=cedict), licensed under the Creative Commons
+  Attribution-ShareAlike 4.0 International licence (https://creativecommons.org/licenses/by-sa/4.0/). Changes: the
+  entries defined as a surname, their pinyin and Wade-Giles, and Cantonese, Hokkien, Teochew and older spellings of
+  common surnames written by hand. Licensed under the same licence.
+
+zh-cantonese.tsv.gz
+  Adapted from the Unicode Han Database (Unihan), Copyright © Unicode, Inc., licensed under the Unicode License v3
+  (https://www.unicode.org/license.txt). Changes: the first kCantonese reading of each character.
+
+zh-wade-giles.tsv.gz
+  Made with pinyin4j (https://github.com/belerweb/pinyin4j), BSD licence: the Wade-Giles of each pinyin syllable.
+
+ko-surnames.tsv.gz
+  Written for this repository: the spellings of common Korean surnames.
